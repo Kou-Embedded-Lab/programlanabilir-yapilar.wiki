@@ -9,5 +9,5 @@
 
 Ova dosyası: https://github.com/Kou-Embedded-Lab/programlanabilir-yapilar/releases/download/v1/xubuntu-kouembedded-v20150916.ova
 
-# (Optional) Hyper-V Hatası Çözümü
+## (Optional) Hyper-V Hatası Çözümü
 
