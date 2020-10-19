@@ -11,3 +11,13 @@ Ova dosyası: https://github.com/Kou-Embedded-Lab/programlanabilir-yapilar/relea
 
 ## (Optional) Hyper-V Hatası Çözümü
 
+![hyper-v hatası](https://drive.google.com/uc?export=download&id=1CM4ftY21kVmsbB7aztULc8F4lzCup6FJ)
+
+Eğer bu hatayı alıyorsanız , yönetici olarak bir terminal açıp aşağıdaki komutu çalıştırınız ve bilgisayarınızı yeniden başlatınız.
+
+> bcdedit /set hypervisorlaunchtype off
+
+
+
+
+
